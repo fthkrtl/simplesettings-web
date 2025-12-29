@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Settings - Access Any Setting Instantly</title>
+    <meta name="description"
+        content="Quickly access any system setting on Android and iOS with Simple Settings. Clean, fast, and powerful.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <img src="logo.png" alt="Logo" style="width: 40px; height: 40px; border-radius: 8px;">
+                <div class="logo">Simple Settings</div>
+            </div>
+            <div class="nav-links">
+                <a href="#features" lang="en">Features</a>
+                <a href="#features" lang="tr">Özellikler</a>
+                <a href="privacy.html" lang="en">Privacy</a>
+                <a href="privacy.html" lang="tr">Gizlilik</a>
+                <button class="lang-switch" onclick="toggleLanguage()">TR / EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between; gap: 4rem;">
+            <div class="hero-content">
+                <h1 lang="en">Access Any Setting <span style="color: #6366f1;">Instantly</span></h1>
+                <h1 lang="tr">Tüm Ayarlara <span style="color: #6366f1;">Anında</span> Erişin</h1>
+                <p lang="en">Stop digging through menus. Find and open any hidden system setting on your Android or iOS
+                    device in 1-click.</p>
+                <p lang="tr">Menülerde kaybolmaya son. Android veya iOS cihazınızdaki gizli ayarları tek tıkla bulun ve
+                    açın.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#" class="btn btn-primary" lang="en">Download App</a>
+                    <a href="#" class="btn btn-primary" lang="tr">Uygulamayı İndir</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero.png" alt="Simple Settings App Mockup">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title" lang="en">Why Simple Settings?</h2>
+            <h2 class="section-title" lang="tr">Neden Simple Settings?</h2>
+            <div class="grid">
+                <div class="card">
+                    <i data-lucide="search"></i>
+                    <h3 lang="en">Deep Link Magic</h3>
+                    <h3 lang="tr">Hızlı Bağlantılar</h3>
+                    <p lang="en">Jump directly to specific settings pages like Battery Health, Developer Options, or APN
+                        settings.</p>
+                    <p lang="tr">Pil Sağlığı, Geliştirici Seçenekleri veya APN ayarları gibi özel sayfalara doğrudan
+                        atlayın.</p>
+                </div>
+                <div class="card">
+                    <i data-lucide="layers"></i>
+                    <h3 lang="en">Categorized Access</h3>
+                    <h3 lang="tr">Kategorize Erişim</h3>
+                    <p lang="en">All settings are beautifully organized by category: Connectivity, Display, Security,
+                        and more.</p>
+                    <p lang="tr">Tüm ayarlar kategorilere göre düzenlenmiştir: Bağlantı, Ekran, Güvenlik ve daha
+                        fazlası.</p>
+                </div>
+                <div class="card">
+                    <i data-lucide="shield-check"></i>
+                    <h3 lang="en">Privacy First</h3>
+                    <h3 lang="tr">Önce Gizlilik</h3>
+                    <p lang="en">No data collection. No tracking. Just a simple tool that works offline and respects
+                        your privacy.</p>
+                    <p lang="tr">Veri toplama yok. Takip yok. Sadece internetsiz çalışan ve gizliliğinize saygı duyan
+                        bir araç.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="privacy.html" lang="en">Privacy Policy</a>
+                <a href="privacy.html" lang="tr">Gizlilik Politikası</a>
+                <a href="mailto:support@simplesettings.app" lang="en">Support</a>
+                <a href="mailto:support@simplesettings.app" lang="tr">Destek</a>
+            </div>
+            <p>&copy; 2025 Simple Settings. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function toggleLanguage() {
+            document.body.classList.toggle('lang-tr');
+            const newLang = document.body.classList.contains('lang-tr') ? 'tr' : 'en';
+            localStorage.setItem('preferred-lang', newLang);
+        }
+
+        // Initialize language
+        const savedLang = localStorage.getItem('preferred-lang');
+        if (savedLang === 'tr') {
+            document.body.classList.add('lang-tr');
+        }
+    </script>
+</body>
+
+</html>

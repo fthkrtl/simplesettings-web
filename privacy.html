@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Simple Settings</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="privacy-page">
+    <nav>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 0.75rem;">
+                <img src="logo.png" alt="Logo" style="width: 32px; height: 32px; border-radius: 6px;">
+                <div class="logo">Simple Settings</div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" lang="en">Home</a>
+                <a href="index.html" lang="tr">Ana Sayfa</a>
+                <button class="lang-switch" onclick="toggleLanguage()">TR / EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="padding: 4rem 2rem; max-width: 800px;">
+        <div lang="en">
+            <h1>Privacy Policy</h1>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem;">Last Updated: December 2025</p>
+
+            <h3>1. Introduction</h3>
+            <p>Simple Settings ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy
+                explains how we handle information in our mobile application.</p>
+
+            <h3>2. Data Collection</h3>
+            <p><strong>We do not collect any personal data.</strong> Simple Settings is a utility tool that provides
+                shortcuts to system settings. It does not require registration, and it does not access or store your
+                files, contacts, location, or any other personal information.</p>
+
+            <h3>3. Third-Party Services</h3>
+            <p>Our app uses Google AdMob to display advertisements. AdMob may collect and use pseudonymous data (such as
+                advertising IDs) to show relevant ads. You can manage your ad preferences in your device settings.</p>
+
+            <h3>4. Permissions</h3>
+            <p>The app may request standard system permissions only to facilitate opening the corresponding settings
+                pages. We do not use these permissions to collect data.</p>
+
+            <h3>5. Contact Us</h3>
+            <p>If you have any questions about this Privacy Policy, please contact us at support@simplesettings.app</p>
+        </div>
+
+        <div lang="tr">
+            <h1>Gizlilik Politikası</h1>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem;">Son Güncelleme: Aralık 2025</p>
+
+            <h3>1. Giriş</h3>
+            <p>Simple Settings ("biz", "bizim"), gizliliğinizi korumayı taahhüt eder. Bu Gizlilik Politikası, mobil
+                uygulamamızdaki bilgileri nasıl işlediğimizi açıklar.</p>
+
+            <h3>2. Veri Toplama</h3>
+            <p><strong>Herhangi bir kişisel veri toplamıyoruz.</strong> Simple Settings, sistem ayarlarına kısayollar
+                sağlayan bir yardımcı araçtır. Kayıt gerektirmez ve dosyalarınıza, kişilerinize, konumunuza veya diğer
+                kişisel bilgilerinize erişmez veya bunları saklamaz.</p>
+
+            <h3>3. Üçüncü Taraf Hizmetleri</h3>
+            <p>Uygulamamız reklam göstermek için Google AdMob kullanmaktadır. AdMob, ilgili reklamları göstermek için
+                takma ad içeren verileri (reklam kimlikleri gibi) toplayabilir ve kullanabilir. Reklam tercihlerinizi
+                cihaz ayarlarınızdan yönetebilirsiniz.</p>
+
+            <h3>4. İzinler</h3>
+            <p>Uygulama, yalnızca ilgili ayarlar sayfalarını açmayı kolaylaştırmak için standart sistem izinleri
+                isteyebilir. Bu izinleri veri toplamak için kullanmıyoruz.</p>
+
+            <h3>5. Bize Ulaşın</h3>
+            <p>Bu Gizlilik Politikası hakkında herhangi bir sorunuz varsa, lütfen support@simplesettings.app adresinden
+                bizimle iletişime geçin.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Simple Settings. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleLanguage() {
+            document.body.classList.toggle('lang-tr');
+            const newLang = document.body.classList.contains('lang-tr') ? 'tr' : 'en';
+            localStorage.setItem('preferred-lang', newLang);
+        }
+
+        const savedLang = localStorage.getItem('preferred-lang');
+        if (savedLang === 'tr') {
+            document.body.classList.add('lang-tr');
+        }
+    </script>
+</body>
+
+</html>
